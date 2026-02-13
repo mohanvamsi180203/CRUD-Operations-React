@@ -1,3 +1,24 @@
+Dummy Backend Server
+
+> npm i -g json-server    //Mandatory
+
+
+To Run Backend Server
+
+> json-server --watch dbjson --port 5000
+
+Install Axios 
+
+> npm i axios    //Mandatory
+
+
+
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

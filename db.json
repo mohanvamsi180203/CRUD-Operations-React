@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "efa8",
+      "name": "Mohan",
+      "email": "mvsv18k@gmail.com",
+      "department": "MCA",
+      "course": "JFS"
+    },
+    {
+      "id": "eaea",
+      "name": "Bhargav",
+      "email": "bhargav@gmail.com",
+      "department": "CA",
+      "course": "ICAI"
+    }
+  ]
+}

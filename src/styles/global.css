@@ -1,0 +1,21 @@
+*{
+    padding: 0; margin: 0;
+    background-color: antiquewhite;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 75px;
+    background-color: palevioletred;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 30%;
+
+}
+
